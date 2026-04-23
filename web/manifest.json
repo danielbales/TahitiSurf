@@ -1,0 +1,33 @@
+{
+  "name": "Te Moana · Tahiti Surf",
+  "short_name": "Te Moana",
+  "description": "Real-time surf conditions for Tahiti and French Polynesia",
+  "start_url": "/TahitiSurf/",
+  "scope": "/TahitiSurf/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071020",
+  "theme_color": "#071020",
+  "icons": [
+    {
+      "src": "icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["weather", "sports"],
+  "shortcuts": [
+    {
+      "name": "Surf Report",
+      "url": "/TahitiSurf/",
+      "description": "View current surf conditions for Tahiti"
+    }
+  ]
+}
