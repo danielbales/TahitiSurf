@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tahiti-surf-v1';
+const CACHE_NAME = 'tahiti-surf-v2';
 const APP_SHELL = [
   '/TahitiSurf/',
   '/TahitiSurf/index.html',
